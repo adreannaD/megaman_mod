@@ -1,0 +1,63 @@
+entityDef weapon_megaman_buster {
+    "spawnclass" "rvWeapon"
+    "model_view" "models/weapons/megabuster/megabuster_view.md5mesh"
+    "def_hitscan" "hitscan_plasma"
+    "ammoType" "ammo_energy"
+    "fireRate" "0.1"
+}
+
+entityDef weapon_needle_cannon {
+    "spawnclass" "rvWeapon"
+    "def_hitscan" "hitscan_needle"
+    "ammoType" "ammo_energy"
+    "fireRate" "0.05"
+}
+
+entityDef weapon_fire_storm {
+    "spawnclass" "rvWeapon"
+    "def_projectile" "projectile_firestorm"
+    "ammoType" "ammo_energy"
+    "fireRate" "0.5"
+}
+
+entityDef weapon_thunder_beam {
+    "spawnclass" "rvWeapon"
+    "def_projectile" "projectile_thunderbeam"
+    "ammoType" "ammo_energy"
+}
+
+entityDef weapon_hyper_bomb {
+    "spawnclass" "rvWeapon"
+    "def_projectile" "projectile_hyperbomb"
+    "ammoType" "ammo_energy"
+}
+
+entityDef weapon_rolling_cutter {
+    "spawnclass" "rvWeapon"
+    "def_projectile" "projectile_rollingcutter"
+}
+
+entityDef weapon_magnet_missile {
+    "spawnclass" "rvWeapon"
+    "def_projectile" "projectile_magnetmissile"
+}
+
+entityDef weapon_pharaoh_shot {
+    "spawnclass" "rvWeapon"
+    "def_hitscan" "hitscan_pharaoh"
+}
+
+entityDef weapon_spark_shock {
+    "spawnclass" "rvWeapon"
+    "def_projectile" "projectile_sparkshock"
+}
+
+entityDef weapon_super_arm {
+    "spawnclass" "rvWeapon"
+    "def_projectile" "projectile_superarm"
+}
+
+entityDef weapon_magnet_beam {
+    "spawnclass" "rvWeapon"
+    "def_projectile" "projectile_magnetbeam"
+}

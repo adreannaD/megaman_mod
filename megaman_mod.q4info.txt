@@ -1,0 +1,11 @@
+{
+    name        "Mega Man Mod"
+    description "Transforms Quake 4 into a Mega Man–style experience featuring energy-based weapons, loot-dropping enemies, boss powers, and player abilities."
+    author      "Adreanna"
+    version     "1.0"
+    website     "https://github.com/adreannaD/megaman_mod"
+    preview     "gfx/loadscreens/megaman_mod.tga"
+    date        "2025-10-10"
+    game        "Quake 4"
+    basedir     "base"
+}

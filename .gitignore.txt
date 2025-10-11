@@ -1,0 +1,25 @@
+# Visual Studio and temporary files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Quake 4 build and runtime files
+*.log
+*.dmp
+*.dll
+*.pk4
+*.exe
+*.bin
+
+# System and OS files
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.tmp
+
+# Ignore OneDrive sync errors
+~$*

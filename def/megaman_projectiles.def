@@ -1,0 +1,79 @@
+// ============================================================
+// MEGA MAN PROJECTILES - Quake 4 Mod
+// ============================================================
+
+entityDef projectile_firestorm {
+    "spawnclass" "idProjectile"
+    "model" "models/projectiles/fireball.lwo"
+    "velocity" "1200"
+    "damage" "25"
+    "damage_radius" "100"
+    "fx_explode" "fx/fire_explosion"
+    "snd_explode" "sound/weapons/firestorm/explode.wav"
+}
+
+entityDef projectile_thunderbeam {
+    "spawnclass" "idProjectile"
+    "model" "models/projectiles/thunderbeam.lwo"
+    "velocity" "1500"
+    "damage" "15"
+    "fx_explode" "fx/thunder_hit"
+    "fx_trail" "fx/thunder_trail"
+}
+
+entityDef projectile_hyperbomb {
+    "spawnclass" "idProjectile"
+    "model" "models/projectiles/hyperbomb.lwo"
+    "velocity" "600"
+    "damage" "80"
+    "damage_radius" "400"
+    "fuse_time" "2.0"
+    "fx_explode" "fx/hyperbomb_explosion"
+    "snd_explode" "sound/weapons/hyperbomb/explode.wav"
+}
+
+entityDef projectile_rollingcutter {
+    "spawnclass" "idProjectile"
+    "model" "models/projectiles/rollingcutter.lwo"
+    "velocity" "900"
+    "return_time" "1.5"
+    "damage" "25"
+    "bounce" "1"
+    "fx_explode" "fx/cutter_hit"
+    "fx_return" "fx/cutter_return"
+}
+
+entityDef projectile_magnetmissile {
+    "spawnclass" "idProjectile"
+    "model" "models/projectiles/magnetmissile.lwo"
+    "velocity" "1000"
+    "damage" "40"
+    "homing" "1"
+    "seek_radius" "600"
+    "fx_explode" "fx/magnet_explosion"
+}
+
+entityDef projectile_sparkshock {
+    "spawnclass" "idProjectile"
+    "model" "models/projectiles/sparkshock.lwo"
+    "velocity" "1300"
+    "damage" "20"
+    "stun_on_hit" "1"
+    "fx_explode" "fx/spark_hit"
+}
+
+entityDef projectile_superarm {
+    "spawnclass" "idProjectile"
+    "model" "models/projectiles/gutblock.lwo"
+    "velocity" "700"
+    "damage" "60"
+    "fx_explode" "fx/block_break"
+}
+
+entityDef projectile_magnetbeam {
+    "spawnclass" "idProjectile"
+    "model" "models/projectiles/magnetbeam.lwo"
+    "velocity" "0"
+    "lifetime" "5000"
+    "fx_explode" "fx/magnet_platform"
+}

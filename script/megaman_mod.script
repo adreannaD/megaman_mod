@@ -1,0 +1,34 @@
+// ===========================================================
+// MegaMan Mod Master Script
+// ===========================================================
+
+#include "mm_powerups.script"
+
+void MegaManMod_Init() {
+    sys.println("MegaMan Mod Scripts Initialized!");
+}
+
+
+// ===========================================================
+// Power-Up Script Objects
+// ===========================================================
+
+object Powerup_SpeedBoost {
+    void init() {
+        sys.println("Speed Boost power-up initialized.");
+    }
+    void pickup(entity player) {
+        sys.println("Speed Boost picked up!");
+        ActivateSpeedBoost(player);
+    }
+}
+
+object Powerup_Invulnerability {
+    void init() {
+        sys.println("Invulnerability power-up initialized.");
+    }
+    void pickup(entity player) {
+        sys.println("Invulnerability picked up!");
+        ActivateInvulnerability(player);
+    }
+}

@@ -1,0 +1,43 @@
+//----------------------------------------------------------------
+// mm_powerups.def
+// Mega Man Mod – Custom Power-Ups
+//----------------------------------------------------------------
+
+//---------------------------------------------------------------
+// SPEED BOOST POWER-UP
+//---------------------------------------------------------------
+entityDef item_speedboost
+{
+    "inherit"           "item_powerup"
+    "editor_usage"      "Speed Boost Power-Up"
+    "spawnclass"        "idItem"
+    "model"             "models/pick_ups/sp_pickups/sp_health.lwo"
+    "size"              "32 32 32"
+    "inv_name"          "Speed Boost"
+    "inv_icon"          "gfx/guis/hud/icons/item_powerup.tga"
+    "fx_idle"           "effects/items/powerup_idle.fx"
+    "snd_acquire"       "items_powerup"
+    "respawn"           "30"
+    "editor_ignore"     "0"
+    "scriptobject"      "Powerup_SpeedBoost"
+}
+
+
+//---------------------------------------------------------------
+// INVULNERABILITY POWER-UP
+//---------------------------------------------------------------
+entityDef item_invulnerability
+{
+    "inherit"           "item_powerup"
+    "editor_usage"      "Temporary Invulnerability"
+    "spawnclass"        "idItem"
+    "model"             "models/items/health_medium.lwo"
+    "size"              "32 32 32"
+    "inv_name"          "Invulnerability"
+    "inv_icon"          "gfx/guis/hud/icons/item_powerup.tga"
+    "fx_idle"           "effects/items/powerup_idle.fx"
+    "snd_acquire"       "items_powerup"
+    "respawn"           "30"
+    "editor_ignore"     "0"
+    "scriptobject"      "Powerup_Invulnerability"
+}

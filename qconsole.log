@@ -1,0 +1,91 @@
+log file 'qconsole.log' opened on Sun Oct 12 13:54:15 2025
+
+]reload decls
+Unknown command 'reload'
+]reloaddecls
+Loading guides.... 64 loaded
+reloading changed decl files:
+]listentities mm_
+ Num  EntityDef            Class                Name
+--------------------------------------------------------------------
+...0 entities
+...0 bytes of spawnargs
+]listentities item_
+ Num  EntityDef            Class                Name
+--------------------------------------------------------------------
+...0 entities
+...0 bytes of spawnargs
+]dir def
+Listing of def/*
+---------------
+ammo.def
+megaman_mod.def
+megaman_projectiles.def
+megaman_weapons.def
+mm_powerups.def
+powerups.def
+player.def
+weapons
+items.def
+ai
+buycosts.gnumeric
+maps.def
+mp.def
+q4xdamage.def
+raven_mappack.def
+triggers.def
+levels
+vehicles
+aas.def
+ai.def
+bodies_and_parts.def
+damage.def
+debris.def
+debug.def
+env.def
+exploding.def
+func.def
+info.def
+melee.def
+misc.def
+moveable.def
+moveable_items.def
+path.def
+player_meshes.def
+projectiles.def
+ragdoll.def
+reactive.def
+target.def
+tools.def
+cinematics
+mapobjects
+work
+42 files
+]quit
+------------ Game Map Shutdown --------------
+---------------------------------------------
+--------------- BSE Shutdown ----------------
+---------------------------------------------
+Shutting down sound hardware
+idRenderSystem::Shutdown()
+Shutting down OpenGL subsystem
+...wglMakeCurrent( NULL, NULL ): success
+...deleting GL context: success
+...releasing DC: success
+...destroying window
+...shutting down QGL
+...unloading OpenGL DLL
+--------------- Game Shutdown ---------------
+rvStatAllocator:  dump of usage stats
+	0 total bytes handed out in 0 requests
+	begin game:      0;  end game:        0
+	player hit:      0;  player kill:     0
+	player death:    0;
+	damage dealt:    0;  damage taken:    0
+	stat team:       0
+	flag capture:    0;
+	flag drop:       0;  flag return:     0
+------------ Game Map Shutdown --------------
+---------------------------------------------
+Shutdown event system
+---------------------------------------------

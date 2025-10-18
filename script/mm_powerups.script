@@ -1,0 +1,105 @@
+// ===========================================================
+// MegaMan Mod - Player Powerups Script
+// File: script/mm_powerups.script
+// ===========================================================
+
+// ===========================================================
+// Script object: Powerup_SpeedBoost
+// ===========================================================
+object Powerup_SpeedBoost : idItem {
+
+    void init() {
+        sys.println("Powerup_SpeedBoost initialized");
+    }
+
+    void pickup(entity player) {
+        sys.println("SpeedBoost powerup collected!");
+        ActivateSpeedBoost(player);
+        remove();
+    }
+}
+
+
+// -----------------------------------------------------------
+// SPEED BOOST
+// -----------------------------------------------------------
+object Powerup_SpeedBoost {
+    void init() {
+        sys.println("Speed Boost pickup triggered!");
+    }
+
+    void activate(entity player) {
+        sys.println("Speed Boost Activated");
+        player.setKey("speedMultiplier", "2.0");
+        sys.wait(10);
+        player.setKey("speedMultiplier", "1.0");
+        sys.println("Speed Boost Ended");
+    }
+}
+
+// -----------------------------------------------------------
+// INVULNERABILITY
+// -----------------------------------------------------------
+object Powerup_Invulnerability {
+    void init() {
+        sys.println("Invulnerability pickup triggered!");
+    }
+
+    void activate(entity player) {
+        sys.println("Invulnerability Activated");
+        player.setKey("isInvulnerable", "1");
+        sys.wait(5);
+        player.setKey("isInvulnerable", "0");
+        sys.println("Invulnerability Ended");
+    }
+}
+
+// -----------------------------------------------------------
+// DESTRUCTIVE DASH
+// -----------------------------------------------------------
+object Powerup_DestructiveDash {
+    void init() {
+        sys.println("Destructive Dash pickup triggered!");
+    }
+
+    void activate(entity player) {
+        sys.println("Destructive Dash Activated");
+        vector dir = player.getViewForward();
+        player.applyImpulse("origin", dir * 600);
+        sys.spawn("weapon_grenade", player.getOrigin());
+    }
+}
+
+// -----------------------------------------------------------
+// INSTA-KILL
+// -----------------------------------------------------------
+object Powerup_InstaKill {
+    void init() {
+        sys.println("Insta-Kill pickup triggered!");
+    }
+
+    void activate(entity player) {
+        sys.println("Insta-Kill Activated");
+        player.setKey("instaKillMode", "1");
+        sys.wait(7);
+        player.setKey("instaKillMode", "0");
+        sys.println("Insta-Kill Ended");
+    }
+}
+
+// -----------------------------------------------------------
+// ENERGY SLOT
+// -----------------------------------------------------------
+object Powerup_EnergySlot {
+    void init() {
+        sys.println("Energy Slot pickup triggered!");
+    }
+
+    void activate(entity player) {
+        sys.println("Energy Slot Activated");
+        float ammo = player.getFloatKey("max_ammo");
+        float energy = player.getFloatKey("max_energy");
+        player.setKey("max_ammo", ammo + 50);
+        player.setKey("max_energy", energy + 25);
+    }
+}

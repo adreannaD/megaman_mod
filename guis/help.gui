@@ -1,0 +1,66 @@
+windowDef help
+{
+    rect 0,0,640,480
+    visible 1
+    backcolor 0,0,0,1
+    nocursor 0
+    background "gfx/guis/mainmenu/bg2"
+    matcolor 1,1,1,0.3
+
+    // --- Title ---
+    windowDef title
+    {
+        rect 120,40,400,40
+        visible 1
+        forecolor 0,1,1,1
+        text "Mega Man Mod Help"
+        textscale 0.45
+        font "fonts/marine"
+    }
+
+    // --- Info Text ---
+    windowDef info
+    {
+        rect 60,100,520,300
+        visible 1
+        forecolor 1,1,1,1
+        textscale 0.25
+        font "fonts/marine"
+        text "Welcome to the Mega Man Mod!\n\n- Use the Mega Buster to defeat enemies and collect energy.\n- Defeat bosses to earn elemental powers (Fire, Ice, Electric, etc.).\n- Switch between powers to exploit enemy weaknesses.\n- Your HUD displays your current weapon charge level.\n- Press ESC to return to the main menu."
+    }
+
+    // --- Border ---
+    windowDef border
+    {
+        rect 50,90,540,300
+        visible 1
+        backcolor 0,0,0,0
+        bordercolor 0.2,0.8,1,0.6
+        bordersize 2
+    }
+
+    // --- Close Button ---
+    buttonDef btnClose
+    {
+        rect 250,420,140,32
+        visible 1
+        text "Close"
+        font "fonts/stone"
+        textscale 0.3
+        forecolor 0,1,1,1
+        backcolor 0.2,0.2,0.2,1
+        bordercolor 0,1,1,1
+        bordersize 1
+
+        onAction
+        {
+            cmd "play menu_click";
+            gui "pop";
+        }
+    }
+
+    onESC
+    {
+        gui "pop";
+    }
+}

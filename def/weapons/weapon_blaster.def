@@ -1,0 +1,22 @@
+//----------------------------------------------------------------
+// weapon_blaster.def  (Mega Buster replacement)
+//----------------------------------------------------------------
+
+entityDef weapon_blaster {
+    "spawnclass"        "rvWeapon"                // existing C++ class
+    "weaponclass"       "rvWeaponBlaster"         // keep base class
+    "model_view"        "models/weapons/blaster/view.md5mesh"
+    "model_world"       "models/weapons/blaster/world/blaster.md5mesh"
+
+    // --- gameplay ---
+    "ammoType"          "ammo_energy"             // uses your custom energy ammo
+    "fireRate"          "0.25"
+    "inv_weapon"        "weapon_blaster"
+    "inv_name"          "Mega Buster"
+    "snd_fire"          "sound/weapons/blaster/fire.wav"
+
+    // --- optional FX tweaks ---
+    "fx_muzzleflash"    "effects/weapons/megabuster/fly.fx"
+    "fx_impact"         "effects/weapons/megabuster/impact_default.fx"
+    "def_damage"        "damage_megaman_buster"
+}

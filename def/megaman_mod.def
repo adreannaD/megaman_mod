@@ -1,0 +1,20 @@
+// ===========================================================
+// MegaMan Mod Loader Definition (forced include test)
+// File: def/megaman_mod.def
+// ===========================================================
+
+// --- Core loader object ---
+entityDef megaman_mod_loader {
+    "scriptobject" "MegaManMod"
+}
+
+// --- Force a valid entity so this file always parses ---
+entityDef mm_test_item {
+    "inherit"      "item_powerup"
+    "model"        "models/items/health_medium.lwo"
+    "name"         "MM Test Item"
+    "inv_name"     "MM Test Item"
+}
+
+// --- Include custom definitions ---
+#include "mm_powerups.def"

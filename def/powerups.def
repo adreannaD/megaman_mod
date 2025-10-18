@@ -1,0 +1,49 @@
+// =====================================================
+// Mega Man Mod - Powerups Definition File
+// Location: megaman_mod/def/powerups.def
+// =====================================================
+
+entityDef powerup_speedboost
+{
+    "spawnclass"            "idPowerup"
+    "inv_name"              "Speed Boost"
+    "inv_ammo"              "1"
+    "duration"              "10000" // 10 seconds
+    "fx"                    "fx/powerup_speed.tga"
+    "snd_activate"          "sound/powerups/speedboost_activate"
+}
+
+entityDef powerup_invulnerability
+{
+    "spawnclass"            "idPowerup"
+    "inv_name"              "Invulnerability"
+    "duration"              "5000" // 5 seconds
+    "fx"                    "fx/powerup_invuln.tga"
+    "snd_activate"          "sound/powerups/invuln_activate"
+}
+
+entityDef powerup_dash
+{
+    "spawnclass"            "idPowerup"
+    "inv_name"              "Destructive Dash"
+    "duration"              "8000"
+    "fx"                    "fx/powerup_dash.tga"
+    "snd_activate"          "sound/powerups/dash_activate"
+}
+
+entityDef powerup_instakill
+{
+    "spawnclass"            "idPowerup"
+    "inv_name"              "Insta-Kill"
+    "duration"              "7000"
+    "fx"                    "fx/powerup_kill.tga"
+    "snd_activate"          "sound/powerups/instakill_activate"
+}
+
+entityDef powerup_energyslot
+{
+    "spawnclass"            "idPowerup"
+    "inv_name"              "Energy Slot"
+    "fx"                    "fx/powerup_energy.tga"
+    "snd_activate"          "sound/powerups/energy_activate"
+}
